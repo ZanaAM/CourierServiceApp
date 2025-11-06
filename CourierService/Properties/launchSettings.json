@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "CourierService": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
